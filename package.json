@@ -1,0 +1,20 @@
+{
+  "name": "kafaa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "كفاءة — قارن جهازين بالتكلفة الحقيقية على مدى سنين، على سعرك الحدّي في الفاتورة",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "express": "^5.1.0"
+  }
+}
